@@ -1,0 +1,6 @@
+timestamp,unix_timestamp,category,category_name,seed,description,call_chain_depth,exception_code,intensity,recursion_depth,memory_size,random_mode,generate_minidump
+"2026-04-09 12:24:00",1775730240,2,"Illegal Instruction",197706079,"Intentional illegal instruction",6,3221225501,2,6,885056,true,true
+"2026-04-09 12:24:43",1775730283,9,"Access Violation",704501368,"Intentional access violation",4,3221225477,2,4,588299,true,true
+"2026-04-09 12:24:44",1775730284,4,"Heap Corruption",704501368,"Intentional heap corruption with size 591002",18,3221226356,2,18,591002,true,true
+"2026-04-09 12:24:44",1775730284,11,"Stack Buffer Overflow",704501368,"Intentional stack buffer overflow with size 158094",18,0,4,18,158094,true,true
+"2026-04-09 12:24:45",1775730285,4,"Heap Corruption",704501368,"Intentional heap corruption with size 101689",19,3221226356,5,19,101689,true,true

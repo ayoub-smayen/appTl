@@ -1,0 +1,77 @@
+Start testing: Apr 14 14:29 Paris, Madrid (heure d’été)
+----------------------------------------------------------
+1/2 Testing: cpp_coredump_auto_test
+1/2 Test: cpp_coredump_auto_test
+Command: "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/Release/CoreDumpApp.exe"
+Directory: C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build
+"cpp_coredump_auto_test" start time: Apr 14 14:29 Paris, Madrid (heure d’été)
+Output:
+----------------------------------------------------------
+
+============================================================
+  RUNNING ALL CRASH TESTS (SAFE MODE) [AUTO]
+============================================================
+
+
+[0/6] Executing crash test type 0...
+
+[1/6] Executing crash test type 1...
+
+[2/6] Executing crash test type 2...
+
+[3/6] Executing crash test type 3...
+
+[4/6] Executing crash test type 4...
+
+[5/6] Executing crash test type 5...
+
+[6/6] Executing crash test type 6...
+
+============================================================
+  All crash tests completed and appended to files
+============================================================
+
+<end of output>
+Test time =   2.62 sec
+----------------------------------------------------------
+Test Passed.
+"cpp_coredump_auto_test" end time: Apr 14 14:29 Paris, Madrid (heure d’été)
+"cpp_coredump_auto_test" time elapsed: 00:00:02
+----------------------------------------------------------
+
+2/2 Testing: cpp_crash_csv_analyzer_auto
+2/2 Test: cpp_crash_csv_analyzer_auto
+Command: "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/Release/test_crash_csv_analyzer.exe"
+Directory: C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build
+"cpp_crash_csv_analyzer_auto" start time: Apr 14 14:29 Paris, Madrid (heure d’été)
+Output:
+----------------------------------------------------------
+Crash CSV Analyzer (Multi-threaded)
+
+[General Stats]
+Crashes: 1
+Intensity min/max/avg: 2/2/2
+
+[Categories]
+Illegal Instruction: 1
+
+[Severity]
+Level 2: 1
+
+[Timeline]
+First: 2026-04-09 12:24:00
+Last : 2026-04-09 12:24:00
+
+[Top Crashes]
+Saved: analysis_report.csv
+
+Done
+<end of output>
+Test time =   2.04 sec
+----------------------------------------------------------
+Test Passed.
+"cpp_crash_csv_analyzer_auto" end time: Apr 14 14:29 Paris, Madrid (heure d’été)
+"cpp_crash_csv_analyzer_auto" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Apr 14 14:29 Paris, Madrid (heure d’été)

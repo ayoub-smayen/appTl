@@ -1,0 +1,10 @@
+^C:\USERS\G702306\DESKTOP\CHATAPP\APPCPP\APPPY\LINPROC--MAIN2\LINPROC--MAIN\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main -BC:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build --check-stamp-file C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

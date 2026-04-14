@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\build\CMakeFiles\2df83c66afa205449783a41911749132\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{036FFA1F-A4E0-37C1-B456-AED57AB28CCF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

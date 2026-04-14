@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\crash_simulator\build\CMakeFiles\d5e3b7865f0db4c601e309e9663b7c23\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{93FD103C-1C58-30F2-9CDB-8CB6BE58C454}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

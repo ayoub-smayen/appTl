@@ -1,0 +1,10 @@
+^C:\USERS\G702306\DESKTOP\CHATAPP\APPCPP\APPPY\LINPROC--MAIN2\LINPROC--MAIN\BUILD\CMAKEFILES\2DF83C66AFA205449783A41911749132\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main -BC:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CoreDumpPFE.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

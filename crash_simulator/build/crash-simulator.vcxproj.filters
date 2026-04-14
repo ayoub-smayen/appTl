@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\crash_simulator\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\crash_simulator\src\Randomizer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\crash_simulator\src\Simulator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\crash_simulator\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FA663C1B-59C3-367E-9FE0-39D63036B010}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

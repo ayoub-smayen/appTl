@@ -1,0 +1,5 @@
+category,count
+"Access Violation",1
+"Heap Corruption",2
+"Illegal Instruction",1
+"Stack Buffer Overflow",1

@@ -1,0 +1,6 @@
+C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/coredump_core.dir
+C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/CoreDumpApp.dir
+C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/test_crash_csv_analyzer.dir
+C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/CMakeFiles/ZERO_CHECK.dir

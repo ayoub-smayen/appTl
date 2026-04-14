@@ -1,0 +1,36 @@
+# CMake generated Testfile for 
+# Source directory: C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main
+# Build directory: C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+if(CTEST_CONFIGURATION_TYPE MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
+  add_test(cpp_coredump_auto_test "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/Debug/CoreDumpApp.exe")
+  set_tests_properties(cpp_coredump_auto_test PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;92;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
+  add_test(cpp_coredump_auto_test "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/Release/CoreDumpApp.exe")
+  set_tests_properties(cpp_coredump_auto_test PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;92;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
+  add_test(cpp_coredump_auto_test "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/MinSizeRel/CoreDumpApp.exe")
+  set_tests_properties(cpp_coredump_auto_test PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;92;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
+  add_test(cpp_coredump_auto_test "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/RelWithDebInfo/CoreDumpApp.exe")
+  set_tests_properties(cpp_coredump_auto_test PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;92;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+else()
+  add_test(cpp_coredump_auto_test NOT_AVAILABLE)
+endif()
+if(CTEST_CONFIGURATION_TYPE MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
+  add_test(cpp_crash_csv_analyzer_auto "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/Debug/test_crash_csv_analyzer.exe")
+  set_tests_properties(cpp_crash_csv_analyzer_auto PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;96;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
+  add_test(cpp_crash_csv_analyzer_auto "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/Release/test_crash_csv_analyzer.exe")
+  set_tests_properties(cpp_crash_csv_analyzer_auto PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;96;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
+  add_test(cpp_crash_csv_analyzer_auto "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/MinSizeRel/test_crash_csv_analyzer.exe")
+  set_tests_properties(cpp_crash_csv_analyzer_auto PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;96;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
+  add_test(cpp_crash_csv_analyzer_auto "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/build/RelWithDebInfo/test_crash_csv_analyzer.exe")
+  set_tests_properties(cpp_crash_csv_analyzer_auto PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;96;add_test;C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/CMakeLists.txt;0;")
+else()
+  add_test(cpp_crash_csv_analyzer_auto NOT_AVAILABLE)
+endif()

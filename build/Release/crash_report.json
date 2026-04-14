@@ -1,0 +1,567 @@
+[
+  {
+  "timestamp"      : "2026-04-14 14:28:11",
+  "unix_timestamp" : 1776169691,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 0.00,
+    "memory_used_kb"    : 13831260,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:11",
+  "unix_timestamp" : 1776169691,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 21.15,
+    "memory_used_kb"    : 13836180,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:11",
+  "unix_timestamp" : 1776169691,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 31.25,
+    "memory_used_kb"    : 13848768,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:11",
+  "unix_timestamp" : 1776169691,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 14.42,
+    "memory_used_kb"    : 13854044,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:12",
+  "unix_timestamp" : 1776169692,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 20.54,
+    "memory_used_kb"    : 13854060,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:12",
+  "unix_timestamp" : 1776169692,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 18.75,
+    "memory_used_kb"    : 13851496,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:12",
+  "unix_timestamp" : 1776169692,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 18840,
+  "thread_id"      : 34088,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 31.73,
+    "memory_used_kb"    : 13854384,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:39",
+  "unix_timestamp" : 1776169719,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 0.00,
+    "memory_used_kb"    : 13837608,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:39",
+  "unix_timestamp" : 1776169719,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 52.68,
+    "memory_used_kb"    : 13842100,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:40",
+  "unix_timestamp" : 1776169720,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 47.32,
+    "memory_used_kb"    : 13764480,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:40",
+  "unix_timestamp" : 1776169720,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 50.89,
+    "memory_used_kb"    : 13751916,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:40",
+  "unix_timestamp" : 1776169720,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 54.46,
+    "memory_used_kb"    : 13763788,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:40",
+  "unix_timestamp" : 1776169720,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 51.92,
+    "memory_used_kb"    : 13608764,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:28:40",
+  "unix_timestamp" : 1776169720,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 36860,
+  "thread_id"      : 25628,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 49.11,
+    "memory_used_kb"    : 13623600,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:02",
+  "unix_timestamp" : 1776169802,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 0.00,
+    "memory_used_kb"    : 13853756,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:02",
+  "unix_timestamp" : 1776169802,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 28.57,
+    "memory_used_kb"    : 13852800,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:03",
+  "unix_timestamp" : 1776169803,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 15.38,
+    "memory_used_kb"    : 13853204,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:03",
+  "unix_timestamp" : 1776169803,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 6.25,
+    "memory_used_kb"    : 13864840,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:03",
+  "unix_timestamp" : 1776169803,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 7.21,
+    "memory_used_kb"    : 13860932,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:03",
+  "unix_timestamp" : 1776169803,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 7.96,
+    "memory_used_kb"    : 13861016,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}
+,
+  {
+  "timestamp"      : "2026-04-14 14:30:03",
+  "unix_timestamp" : 1776169803,
+  "fault_type"     : 1,
+  "file"           : "C:\Users\G702306\Desktop\chatapp\appCpp\appPy\linproc--main2\linproc--main\src\main.cpp",
+  "line"           : 28,
+  "function"       : "",
+  "process_id"     : 35212,
+  "thread_id"      : 29128,
+  "stack_depth"    : 0,
+  "call_stack": [
+  ],
+  "system_metrics": {
+    "cpu_usage_percent" : 21.43,
+    "memory_used_kb"    : 13867624,
+    "memory_total_kb"   : 16509732,
+    "thread_count"      : 1,
+    "process_name"      : "CoreDumpApp.exe"
+  },
+  "analysis": {
+    "probable_cause"   : "Software Assertion - logic error detected",
+    "severity"         : "MEDIUM",
+    "recommendation"   : "Review condition checks and input validation",
+    "confidence_score" : 90
+  }
+}

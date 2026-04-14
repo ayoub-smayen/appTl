@@ -1,0 +1,10 @@
+^C:\USERS\G702306\DESKTOP\CHATAPP\APPCPP\APPPY\LINPROC--MAIN2\LINPROC--MAIN\CRASH_SIMULATOR\BUILD\CMAKEFILES\D5E3B7865F0DB4C601E309E9663B7C23\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/crash_simulator -BC:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/crash_simulator/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/G702306/Desktop/chatapp/appCpp/appPy/linproc--main2/linproc--main/crash_simulator/build/CrashSimulator.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

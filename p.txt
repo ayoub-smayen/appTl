@@ -1,0 +1,85 @@
+#include <iostream>
+#include <queue>
+#include <thread>
+#include <mutex>
+#include <condition_variable>
+#include <functional>
+#include <vector>
+#include <chrono>
+
+struct Task {
+    int priority;                     // Higher number = higher priority
+    std::function<void()> func;       // The task to run
+
+    // For priority_queue (max-heap)
+    bool operator<(const Task& other) const {
+        return priority < other.priority;
+    }
+};
+
+class TaskScheduler {
+private:
+    std::priority_queue<Task> taskQueue;
+    std::mutex mtx;
+    std::condition_variable cv;
+    bool stop = false;
+
+public:
+    void pushTask(int priority, std::function<void()> func) {
+        std::lock_guard<std::mutex> lock(mtx);
+        taskQueue.push(Task{ priority, func });
+        cv.notify_one();
+    }
+
+    void workerThread() {
+        while (true) {
+            Task task;
+            {
+                std::unique_lock<std::mutex> lock(mtx);
+                cv.wait(lock, [&] { return stop || !taskQueue.empty(); });
+
+                if (stop && taskQueue.empty())
+                    return;
+
+                task = taskQueue.top();
+                taskQueue.pop();
+            }
+
+            task.func();  // Run the task
+        }
+    }
+
+    void startWorkers(int count) {
+        for (int i = 0; i < count; i++) {
+            std::thread(&TaskScheduler::workerThread, this).detach();
+        }
+    }
+
+    void shutdown() {
+        std::lock_guard<std::mutex> lock(mtx);
+        stop = true;
+        cv.notify_all();
+    }
+};
+
+int main() {
+    TaskScheduler scheduler;
+
+    scheduler.startWorkers(3); // Create 3 worker threads
+
+    scheduler.pushTask(1, [] { 
+        std::cout << "Low priority task" << std::endl; 
+    });
+
+    scheduler.pushTask(5, [] { 
+        std::cout << "High priority task" << std::endl; 
+    });
+
+    scheduler.pushTask(3, [] { 
+        std::cout << "Medium priority task" << std::endl; 
+    });
+
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    scheduler.shutdown();
+}
+``
